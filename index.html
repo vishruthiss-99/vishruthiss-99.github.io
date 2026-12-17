@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Vishruthi Sasidharan Sai — MBA Healthcare Management graduate with project experience in business analysis, data analytics and healthcare research.">
+  <title>Vishruthi Sasidharan Sai | Portfolio</title>
+  <style>
+    :root {
+      --ink: #172235; --muted: #627086; --paper: #f7f8fb; --white: #fff;
+      --line: #e5e9f0; --accent: #315b82; --accent2: #dce8f2;
+      --soft: #eef3f7; --radius: 18px; --shadow: 0 14px 40px rgba(24,42,64,.07);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif; }
+    a { color: inherit; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: auto; }
+    header { position: sticky; top: 0; z-index: 5; background: rgba(247,248,251,.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+    nav { display:flex; justify-content:space-between; align-items:center; min-height:68px; gap:20px; }
+    .brand { font-weight:800; letter-spacing:-.03em; text-decoration:none; }
+    .navlinks { display:flex; gap:22px; flex-wrap:wrap; }
+    .navlinks a { text-decoration:none; color:var(--muted); font-size:.92rem; }
+    .navlinks a:hover { color:var(--accent); }
+    .hero { padding:86px 0 70px; }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.14em; font-size:.76rem; font-weight:800; }
+    h1 { font-size:clamp(2.5rem, 6vw, 4.7rem); line-height:1.05; letter-spacing:-.055em; margin:15px 0 20px; max-width:850px; }
+    .lead { max-width:760px; font-size:1.15rem; color:var(--muted); }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:28px; }
+    .btn { display:inline-block; text-decoration:none; padding:11px 18px; border-radius:999px; border:1px solid var(--accent); font-weight:700; font-size:.92rem; }
+    .btn.primary { background:var(--accent); color:white; }
+    .btn.secondary { color:var(--accent); background:transparent; }
+    section { padding:58px 0; }
+    .section-head { margin-bottom:26px; }
+    h2 { font-size:clamp(1.8rem, 3vw, 2.5rem); line-height:1.15; letter-spacing:-.04em; margin:8px 0 10px; }
+    .section-intro { color:var(--muted); max-width:700px; margin:0; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .card { background:var(--white); border:1px solid var(--line); border-radius:var(--radius); padding:24px; box-shadow:var(--shadow); }
+    .project-no { color:var(--accent); font-size:.78rem; font-weight:800; letter-spacing:.12em; }
+    h3 { font-size:1.25rem; line-height:1.25; margin:10px 0; letter-spacing:-.025em; }
+    .card p { color:var(--muted); margin:0 0 15px; }
+    .tags { display:flex; gap:7px; flex-wrap:wrap; margin:16px 0 0; }
+    .tag { font-size:.76rem; padding:5px 9px; border-radius:999px; background:var(--soft); color:#40566f; }
+    .detail { display:inline-block; margin-top:18px; color:var(--accent); font-weight:750; text-decoration:none; }
+    .about-grid { display:grid; grid-template-columns:1.2fr .8fr; gap:22px; }
+    .skill-list { display:flex; flex-wrap:wrap; gap:9px; }
+    .skill { background:white; border:1px solid var(--line); border-radius:999px; padding:8px 13px; color:#405168; font-size:.9rem; }
+    .education { display:grid; gap:14px; }
+    .education-item { border-left:3px solid var(--accent); padding:2px 0 2px 16px; }
+    .education-item strong { display:block; }
+    .education-item span { color:var(--muted); font-size:.92rem; }
+    .contact { background:#eaf0f5; border-top:1px solid var(--line); }
+    .contact-box { display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap; }
+    footer { padding:22px 0; color:var(--muted); font-size:.85rem; }
+    .note { font-size:.88rem; color:var(--muted); background:#fff8e8; border:1px solid #f1e2bd; padding:13px 15px; border-radius:12px; margin-top:22px; }
+    @media (max-width:800px) { .grid { grid-template-columns:1fr; } .about-grid { grid-template-columns:1fr; } .hero { padding:62px 0 48px; } }
+    @media (max-width:560px) { .wrap { width:min(100% - 28px,1080px); } nav { align-items:flex-start; padding:14px 0; flex-direction:column; } .navlinks { gap:13px; } section { padding:42px 0; } }
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">Vishruthi Sasidharan Sai</a>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero wrap" id="home">
+    <div class="eyebrow">Professional Portfolio · Dubai Opportunities</div>
+    <h1>Turning research and data into practical insights.</h1>
+    <p class="lead">MBA Healthcare Management graduate from Middlesex University Dubai, with a BSc in Biotechnology and project experience across business analysis, data analytics and healthcare research.</p>
+    <p class="lead">Currently based in Chennai, India · Open to relocate to Dubai</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">Explore my projects</a>
+      <a class="btn secondary" href="mailto:vishruthiss@gmail.com">Get in touch</a>
+      <a class="btn secondary" href="https://www.linkedin.com/in/vishruthi-sasidharan-sai-158919229/" target="_blank" rel="noopener">LinkedIn profile</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">About</div><h2>A cross-disciplinary foundation</h2>
+        <p class="section-intro">My academic background combines life sciences and healthcare management. Through research and analytical projects, I have developed an interest in using structured analysis, clear reporting and practical recommendations to support better decisions.</p>
+      </div>
+      <div class="about-grid">
+        <div class="card">
+          <h3>What I bring</h3>
+          <p>Research and data interpretation, business-focused reporting, dashboard development, documentation and coordination. I enjoy learning new tools and translating complex information into clear findings.</p>
+          <div class="tags"><span class="tag">Analytical thinking</span><span class="tag">Research</span><span class="tag">Reporting</span><span class="tag">Coordination</span></div>
+        </div>
+        <div class="card" id="education">
+          <h3>Education</h3>
+          <div class="education">
+            <div class="education-item"><strong>MBA – Healthcare Management</strong><span>Middlesex University Dubai · 2024–2025 · Pass with Merit</span></div>
+            <div class="education-item"><strong>BSc – Biotechnology</strong><span>Dwaraka Doss Goverdhan Doss Vaishnav College · 2021–2024 · First Class with Distinction</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Selected work</div><h2>Projects</h2>
+        <p class="section-intro">A selection of academic and analytical projects demonstrating research, data preparation, analysis and communication of findings.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="project-no">01 · BUSINESS INTELLIGENCE</div>
+          <h3>Customer Retention &amp; Churn Analytics</h3>
+          <p>Analysed a customer dataset of 7,000+ records using SQL and Power BI to explore churn patterns, customer segments and revenue impact.</p>
+          <p>Developed an interactive dashboard with KPI cards, filters and customer-status, internet-type and churn-category views. Identified higher churn among fibre-optic customers, early-tenure customers and customers citing competitor offers.</p>
+          <div class="tags"><span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">Power BI</span><span class="tag">DAX</span></div>
+          <a class="detail" href="https://lnkd.in/gCDR38Xd" target="_blank" rel="noopener">View project repository ↗</a>
+        </article>
+        <article class="card">
+          <div class="project-no">02 · E-COMMERCE ANALYSIS</div>
+          <h3>E-commerce Pricing &amp; Customer Engagement</h3>
+          <p>Explored product pricing, discounts, ratings and customer engagement to understand product performance and pricing trends.</p>
+          <p>Used Excel-based data preparation and exploratory analysis, including Power Query and PivotTables, and presented findings through visual reporting. The detailed workflow and findings will be added after final file verification.</p>
+          <div class="tags"><span class="tag">Microsoft Excel</span><span class="tag">Power Query</span><span class="tag">PivotTables</span><span class="tag">Power BI</span></div>
+          <span class="detail">Detailed case study coming soon</span>
+        </article>
+        <article class="card">
+          <div class="project-no">03 · HEALTHCARE RESEARCH</div>
+          <h3>Digital Health Adoption in UAE Healthcare</h3>
+          <p>MBA capstone research exploring stakeholder perspectives on patient-generated health data (PGHD), predictive analytics and chronic disease management in the UAE.</p>
+          <p>Designed a quantitative survey with 200 respondents: 50 healthcare professionals and 150 members of the general public. Analysed responses using IBM SPSS and developed recommendations relating to training, trust, privacy and data integration.</p>
+          <div class="tags"><span class="tag">IBM SPSS</span><span class="tag">Google Forms</span><span class="tag">Survey Research</span><span class="tag">Regression</span></div>
+          <span class="detail">Academic research case study</span>
+        </article>
+      </div>
+      <div class="note">Project descriptions are being refined against the original work files. Certificates, additional dashboard images and expanded case studies will be added in a later update.</div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Capabilities</div><h2>Skills &amp; tools</h2>
+        <p class="section-intro">Tools and capabilities applied across academic research and analytical projects.</p>
+      </div>
+      <div class="card">
+        <div class="skill-list">
+          <span class="skill">Microsoft Excel</span><span class="skill">Power Query</span><span class="skill">PivotTables</span><span class="skill">VLOOKUP / XLOOKUP</span><span class="skill">Power BI</span><span class="skill">SQL</span><span class="skill">MySQL</span><span class="skill">IBM SPSS</span><span class="skill">Microsoft PowerPoint</span><span class="skill">Microsoft Word</span><span class="skill">Data cleaning</span><span class="skill">Data analysis</span><span class="skill">Survey research</span><span class="skill">Reporting</span><span class="skill">Documentation</span><span class="skill">Project coordination</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-box">
+      <div><div class="eyebrow">Contact</div><h2>Let's connect.</h2><p class="section-intro">For opportunities, professional conversations or questions about my projects.</p></div>
+      <div class="actions">
+        <a class="btn primary" href="mailto:vishruthiss@gmail.com">Email me</a>
+        <a class="btn secondary" href="https://www.linkedin.com/in/vishruthi-sasidharan-sai-158919229/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Vishruthi Sasidharan Sai · Portfolio</div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
